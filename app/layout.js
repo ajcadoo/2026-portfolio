@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Josh Howard — Reel",
+  title: "Josh Howard | Work & Case Studies",
   description: "Selected work by Josh Howard",
 };
 

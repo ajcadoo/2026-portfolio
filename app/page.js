@@ -28,6 +28,18 @@ const CASE_STUDIES = [
       "Delivered ahead of deadline and exceeded stakeholder expectations under a compressed event window.",
   },
   {
+    id: "MLKWVcKZHsg",
+    title: "SiriusXM",
+    subtitle: "BTS Interview",
+    role: "Rapid-Turn Content Lead (editorial direction + launch orchestration)",
+    scope:
+      "High-visibility celebrity interview cutdown for national SXM app placement, delivered from capture to publish in a 2-hour turnaround window.",
+    drove:
+      "•	Set editorial priorities and criteria to keep speed high without sacrificing quality\n•	Directed cross-functional handoffs across post, app/publishing, and marketing\n•	Managed stakeholder approvals to enable a same-cycle nationwide release",
+    outcome:
+      "Published nationwide on SXM app within 2-hour window, secured dedicated carousel placement, and aligned digital + radio promotion to drive in-app viewing.",
+  },
+  {
     id: "ggMspFXs954",
     title: "Walmart Connect",
     subtitle: "2025 Brand Refresh Across 7 Core Assets + Templates",
@@ -50,18 +62,6 @@ const CASE_STUDIES = [
       "•	Owned show consistency: pacing, polish, brand, and reliability end-to-end\n•	Standardized execution patterns so each quarter shipped cleanly\n•	Managed the technical + creative handoffs to avoid last-minute chaos",
     outcome:
       "Cut average revision cycles from 7 to 3 by standardizing workflow, QC gates, and stakeholder review.",
-  },
-  {
-    id: "X2rpj4Skrus",
-    title: "Brand Revolution",
-    subtitle: 'Global "Year in Review" Sizzle (Internal Comms)',
-    role: "End-to-End Delivery Lead (post + creative + stakeholder management)",
-    scope:
-      "One hero sizzle to rally global employees and showcase flagship work across the year.",
-    drove:
-      "•	Turned ambiguous inputs into a structured narrative: concept → outline → cut\n•	Owned pacing, polish, QC, and delivery without pulling internal resources in\n•	Drove a clean review loop with stakeholders (fast turns, no churn)",
-    outcome:
-      "One revision. Client was stoked. Reduced their lift to near-zero.",
   },
 ];
 
